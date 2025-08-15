@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Text?>
+
+<fx:root maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="365.0" prefWidth="711.0" style="-fx-background-color: rgba(197, 213, 224, 0.9); -fx-background-radius: 20; -fx-border-color: black; -fx-border-width: 2; -fx-border-radius: 20;" type="AnchorPane" xmlns="http://javafx.com/javafx/21.0.7" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.uniks.stp25.controller.sub.LeaveGameDialogSubComponent">
+   <children>
+      <Text layoutX="168.0" layoutY="87.0" strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-font-size: 25;" text="Do you want to leave the game?" textAlignment="CENTER" />
+      <Text layoutX="182.0" layoutY="138.0" strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-font-size: 18;" text="Note: You cannot rejoin a running game!" textAlignment="CENTER" />
+      <Text fx:id="warningHost1" layoutX="180.0" layoutY="192.0" strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-font-size: 18;" text="WARNING: You are the host of this game." textAlignment="CENTER" />
+      <Text fx:id="warningHost2" layoutX="20.0" layoutY="216.0" strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-font-size: 18;" text="If you leave the game it will be closed and all players will be return to the lobby." textAlignment="CENTER" />
+      <HBox alignment="CENTER" layoutX="2.0" layoutY="272.0" prefHeight="26.0" prefWidth="711.0" spacing="100.0">
+         <children>
+            <Button fx:id="returnButton" mnemonicParsing="false" onAction="#onReturnClick" style="-fx-background-color: #72ae5a; -fx-background-radius: 5; -fx-border-color: black; -fx-border-width: 2; -fx-border-radius: 5; -fx-font-size: 18;" text="Return" />
+            <Button fx:id="leaveButton" mnemonicParsing="false" onAction="#onLeaveClick" style="-fx-background-color: #ec5f66; -fx-background-radius: 5; -fx-border-color: black; -fx-border-width: 2; -fx-border-radius: 5; -fx-font-size: 18;" text="Leave Game" />
+         </children>
+      </HBox>
+   </children>
+</fx:root>

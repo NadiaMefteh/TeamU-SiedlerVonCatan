@@ -1,0 +1,516 @@
+/*
+ * HOW TO APPLY THIS CSS IN SCENE BUILDER:
+ *
+ * 1. Open your FXML file in Scene Builder.
+ * 2. In the top menu, go to "View" → "Show Library Panel" (if not already visible).
+ * 3. In the "Hierarchy" pane (left side), click on the root element (e.g., AnchorPane, VBox, etc.).
+ * 4. In the "Inspector" panel on the right, select the "Properties" tab.
+ * 5. Locate the field labeled "Stylesheets" and click the "+" button.
+ * 6. Select your CSS file from the file browser.
+ *
+ * Once added, all styles defined in this CSS will be applied to elements in this FXML file.
+ * If you want, you can still choose your own size for buttons etc.
+ */
+
+
+.root {
+    -fx-background-repeat: no-repeat;
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+    -fx-font-family: "Cinzel";
+    -fx-font-size: 16px;
+}
+
+/* applying cinzel to the title*/
+.cinzel-title {
+    -fx-font-family: "Cinzel Bold";
+    -fx-font-size: 60px;
+    -fx-text-fill: #040303;
+}
+
+/* applying cinzel to the sub-title*/
+.cinzel-subtitle {
+    -fx-font-family: "Cinzel Bold";
+    -fx-font-size: 24px;
+    -fx-text-fill: #040303;
+}
+
+
+/* ading the login card */
+.login-card {
+    -fx-background-color: rgba(255, 255, 255, 0.85);
+    -fx-background-radius: 50;
+    -fx-padding: 60;
+    -fx-max-width: 200;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0.5, 0, 4);
+}
+
+/* ading the login card */
+.login-cardCreateAccount {
+    -fx-background-color: rgba(255, 255, 255, 0.85);
+    -fx-background-radius: 50;
+    -fx-padding: 45;
+    -fx-max-width: 140;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0.5, 0, 4);
+}
+
+
+.remember-container {
+    -fx-background-color: #fcd596;
+    -fx-border-color: #090505;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 4px;
+    -fx-max-width: 89;
+    -fx-padding: 0 0;
+
+}
+
+/* Remember Me Check Box */
+.remember-check-box {
+    -fx-font-family: "Cinzel Bold";
+    -fx-font-size: 9px;
+    -fx-text-fill: #090505;
+}
+
+.remember-check-box .box {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #090505;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 4px;
+    -fx-padding: 4.5 1.5;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 2, 0, 0, 1);
+}
+
+/* Ausgewählt */
+.remember-check-box:selected .box {
+    -fx-background-color: #090505;
+}
+
+
+/* Der Haken (Markierung) wenn ausgewählt */
+.remember-check-box:selected .mark {
+    -fx-background-color: white;
+}
+
+
+/* Buttons */
+.button {
+    -fx-background-color: #fcd596;
+    -fx-text-fill: #090505;
+    -fx-font-size: 20px;
+    -fx-background-radius: 8px;
+    -fx-border-color: #090505;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 8px;
+    -fx-padding: 8 16;
+    -fx-font-family: "Cinzel Bold";
+}
+
+.CustomSpinnerLR{
+    -fx-background-color: #fcd596;
+    -fx-text-fill: #090505;
+    -fx-font-size: 20px;
+    -fx-background-radius: 8px;
+    -fx-border-color: #090505;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 8px;
+    -fx-padding: 8 16;
+    -fx-font-family: "Cinzel Bold";
+}
+
+/*colorPicker*/
+.hbox-color {
+    -fx-background-color: #fcd596;
+    -fx-background-radius: 8px;
+    -fx-border-color: #090505;
+    -fx-border-radius: 8px;
+}
+
+/* Buttons */
+.buttonGame {
+    -fx-background-color: #fcd596;
+    -fx-text-fill: #090505;
+    -fx-font-size: 16px;
+    -fx-background-radius: 8px;
+    -fx-border-color: #090505;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 8px;
+    -fx-padding: 8 16;
+    -fx-font-family: "Cinzel Bold";
+}
+
+/* Buttons */
+.buttonGray {
+    -fx-background-color: #cdc9c9;
+    -fx-text-fill: #090505;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-border-color: #090505;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 8px;
+    -fx-padding: 8 16;
+    -fx-font-family: "Cinzel";
+}
+
+.buttonGrayColors {
+    -fx-background-color: #cdc9c9;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-border-color: #090505;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 8px;
+    -fx-padding: 8 16;
+    -fx-font-family: "Cinzel";
+    -fx-font-size: 13px;
+}
+
+
+.list-view .scroll-bar:horizontal {
+    -fx-opacity: 0;
+    -fx-max-height: 0;
+    -fx-pref-height: 0;
+}
+
+/* Text Fields */
+
+.text-field {
+    -fx-background-color: #f9f6f1;
+    -fx-text-fill: #090505;
+    -fx-border-color: #090505;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-padding: 5;
+    -fx-font-family: "Cinzel";
+    -fx-font-size: 14px;
+}
+
+.text-field1 {
+    -fx-background-color: #fcd596;
+    -fx-border-color: #090505;
+    -fx-border-width: 1px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-padding: 5;
+    -fx-font-family: "Cinzel";
+    -fx-text-fill: #090505;
+    -fx-font-size: 12px;
+}
+
+/* Password Field */
+
+.password-field {
+    -fx-background-color: #f9f6f1;
+    -fx-text-fill: #090505;
+    -fx-border-color: #090505;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-padding: 5;
+    -fx-font-family: "Cinzel";
+    -fx-font-size: 14px;
+}
+
+/* Labels */
+
+.label {
+    -fx-font-family: "Cinzel";
+    -fx-font-size: 16px;
+    -fx-text-fill: #090505;
+}
+
+/* Text Areas */
+
+.text-area {
+    -fx-background-color: #f9f6f1;
+    -fx-text-fill: #090505;
+    -fx-border-color: #090505;
+    -fx-border-width: 1px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-padding: 5;
+    -fx-font-family: "Cinzel";
+}
+
+/* 1. Grundstyling für deine transparente TextArea */
+.text-area-transparent {
+    -fx-background-color: transparent;                   /* äußerer Hintergrund */
+    -fx-control-inner-background: transparent;           /* innerer Hintergrund (Content) */
+    -fx-background-insets: 0;
+    -fx-control-inner-background-insets: 0;
+    -fx-background-radius: 0;
+    -fx-control-inner-background-radius: 0;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+
+    /* deaktiviertes Control ist sonst semi-transparent */
+    -fx-opacity: 1 !important;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+
+    /* Schrift beibehalten */
+    -fx-text-fill: #090505;
+    -fx-font-family: "Cinzel";
+    -fx-padding: 5;
+    -fx-font-size: 24px;
+}
+
+/* 2. ScrollPane-Hintergründe ebenfalls transparent halten */
+.text-area-transparent .scroll-pane,
+.text-area-transparent .scroll-pane .viewport {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+}
+
+/* 3. Content‐Region final transparent */
+.text-area-transparent .content {
+    -fx-background-color: transparent;
+}
+
+/* Menu Items */
+
+.menu-item {
+    -fx-font-family: "Cinzel";
+    -fx-font-size: 14px;
+    -fx-text-fill: #4b3b2a;
+}
+
+/* Menu Bar */
+
+.menu-bar {
+    -fx-background-color: #e8dcc2;
+}
+
+/* ComboBox */
+
+.combo-box {
+    -fx-background-color: #f9f6f1;
+    -fx-text-fill: #090505;
+    -fx-border-color: #090505;
+    -fx-border-width: 1px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-padding: 5;
+    -fx-font-family: "Cinzel";
+}
+
+/* * Durch die Kombination von .spinner und .trading-spinner erhöhen wir die Spezifität,
+ * sodass diese Regeln nur für Spinner mit dieser Klasse gelten.
+ */
+.spinner.trading-spinner {
+    -fx-font-family: "Cinzel";
+    -fx-pref-width: 150px;
+    -fx-border-color: #333333; /* Ein gemeinsamer Rahmen um das gesamte Element */
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 6px; /* Äußerer Radius für das gesamte Steuerelement */
+    -fx-background-radius: 6px;
+}
+
+/* * Überschreibt das globale .text-field Styling explizit für den Spinner.
+ */
+.spinner.trading-spinner .text-field {
+    -fx-background-color: #edc075;
+    -fx-text-fill: #333333;
+    -fx-prompt-text-fill: #666666;
+
+    /* Wichtig: Zurücksetzen der Border aus dem globalen Stil */
+    -fx-border-width: 0;
+    -fx-border-color: null;
+
+    /* Radien und Padding anpassen */
+    -fx-padding: 5px;
+    -fx-background-radius: 5px 0 0 5px;
+    -fx-border-radius: 5px 0 0 5px;
+}
+
+/* ================================================================== */
+/* SANDFARBENER STIL FÜR COMBOBOX                         */
+/* ================================================================== */
+
+/* -- Styling für die geschlossene ComboBox -- */
+
+/* Allgemeiner Container: Definiert den Rahmen und die abgerundeten Ecken.
+   So wirkt die ComboBox wie eine Einheit. */
+.combo-box.sand-combobox {
+    -fx-border-color: #333333;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-background-color: transparent; /* Der Container selbst ist durchsichtig, die Teile innen haben Farbe */
+}
+
+/* Der sichtbare Teil, der den ausgewählten Wert anzeigt (ohne den Pfeil) */
+.combo-box.sand-combobox .list-cell {
+    -fx-background-color: #edc075;
+    -fx-text-fill: #333333;
+    -fx-font-family: "Cinzel";
+    -fx-padding: 5px 10px;
+    -fx-background-radius: 5px 0 0 5px; /* Nur die linken Ecken abrunden */
+}
+
+/* Der Pfeil-Button am rechten Rand */
+.combo-box.sand-combobox .arrow-button {
+    -fx-background-color: #d1a156; /* Etwas dunkleres Sand für den Kontrast */
+    -fx-background-radius: 0 5px 5px 0; /* Nur die rechten Ecken abrunden */
+    -fx-padding: 0 8px 0 8px;
+}
+
+/* Das Pfeil-Symbol selbst */
+.combo-box.sand-combobox .arrow {
+    -fx-background-color: #333333;
+    -fx-padding: 4px;
+    -fx-shape: "M 0 0 L 4 4 L 8 0 Z"; /* Definiert eine saubere Dreiecks-Form */
+}
+
+/* Hover-Effekt für den Pfeil-Button */
+.combo-box.sand-combobox:hover .arrow-button {
+    -fx-background-color: #e0b166; /* Helleres Sand bei Hover */
+}
+
+
+/* --- Styling für die aufklappende Popup-Liste --- */
+
+/* Der Container der aufklappenden Liste */
+.combo-box-popup .list-view {
+    -fx-background-color: #edc075;
+    -fx-border-color: #333333;
+    -fx-border-width: 1.5px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 10, 0, 0, 3);
+}
+
+/* Die einzelnen Zellen/Einträge in der Liste */
+.combo-box-popup .list-cell {
+    -fx-background-color: transparent; /* Hintergrund der Zelle ist transparent, die ListView dahinter gibt die Farbe */
+    -fx-text-fill: #333333;
+    -fx-font-family: "Cinzel";
+    -fx-padding: 8px 12px;
+}
+
+/* Zelle, wenn die Maus darüber ist (Hover) */
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: #fcd596; /* Helleres Sand zur Hervorhebung */
+    -fx-text-fill: #090505;
+}
+
+/* Die aktuell ausgewählte Zelle in der aufklappenden Liste */
+.combo-box-popup .list-cell:filled:selected {
+    -fx-background-color: #a88244; /* Deutlich dunkleres Sand für die Auswahl */
+    -fx-text-fill: white;
+}
+
+/* ScrollPane */
+
+.scroll-pane {
+    -fx-background-color: #f9f6f1;
+    -fx-border-color: #4b3b2a;
+    -fx-border-width: 1px;
+    -fx-border-radius: 5px;
+}
+
+
+/* Radio Button */
+
+.radio-button {
+    -fx-font-family: "Cinzel";
+    -fx-text-fill: #4b3b2a;
+    -fx-font-size: 16px;
+}
+
+/* ListView */
+
+.list-view {
+    -fx-background-color: #f9f6f1;
+    -fx-border-color: #4b3b2a;
+    -fx-border-width: 1px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-font-family: "Cinzel";
+    -fx-text-fill: #4b3b2a;
+}
+
+/* HBox */
+
+.hbox {
+    -fx-spacing: 10px;
+    -fx-padding: 10px;
+}
+
+/* VBox */
+
+.vbox {
+    -fx-spacing: 10px;
+    -fx-padding: 10px;
+}
+
+/* Normal Text */
+
+Text {
+    -fx-font-size: 25px;
+    -fx-fill: #090706;
+    -fx-font-family: "Cinzel";
+}
+
+
+.custom-hyperlink {
+    -fx-font-size: 15px;
+    -fx-text-fill: #0000ee;
+    -fx-font-family: "Cinzel Bold";
+    -fx-underline: false; /* Optional: remove underline */
+}
+
+/* Stellt sicher, dass die ListCell selbst keinen Hintergrund hat */
+.list-cell {
+    -fx-background-color: transparent;
+}
+
+.custom-slider .track {
+    -fx-background-color: linear-gradient(to bottom,
+    #ffe4b3 0%,
+    #f4c678 100%),
+    #fcd596;
+
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 3, 2; /* less rounding */
+
+    -fx-pref-height: 10px; /* slightly thicker */
+    -fx-border-color: #000000;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 3;
+}
+
+.custom-slider .thumb {
+    -fx-background-color: #a88244;
+    -fx-background-insets: 0;
+    -fx-background-radius: 50%;
+    -fx-pref-width: 10px;
+    -fx-pref-height: 10px;
+    -fx-padding: 4;
+
+    -fx-border-color: #000000;
+    -fx-border-width: 0.5px;
+    -fx-border-radius: 50%;
+}
+
+.trade-dialog-text {
+    -fx-font-size: 16px;
+    -fx-font-family: "Cinzel";
+    -fx-fill: #6B4019;
+}
+
+.trade-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.3);
+    -fx-background-radius: 10;
+}
+
+/*!* Wenn du die Hintergrundfarbe für selektierte oder gehoverte Zellen beibehalten möchtest,
+   musst du diese spezifischer definieren, da transparent alles aufhebt. *!
+.list-cell:filled:selected {
+    -fx-background-color: -fx-selection-bar; !* Standard-Selektionsfarbe *!
+    -fx-background-color: rgba(0, 120, 215, 0.3); !* Beispiel: eine transparente Selektionsfarbe *!
+}
+
+.list-cell:filled:hover {
+    -fx-background-color: -fx-background; !* Setzt den Hover-Hintergrund auf die Standard-Hintergrundfarbe der ListView *!
+    -fx-background-color: rgba(200, 200, 200, 0.1); !* Beispiel: eine leicht transparente Hover-Farbe *!
+}*/

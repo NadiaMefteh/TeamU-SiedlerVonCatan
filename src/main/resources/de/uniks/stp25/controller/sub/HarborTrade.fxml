@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+
+<fx:root type="StackPane" prefHeight="600.0" prefWidth="900.0"
+         stylesheets="@../../styles/GlobalStyles.css"
+         xmlns="http://javafx.com/javafx/21.0.7" xmlns:fx="http://javafx.com/fxml/1"
+         fx:controller="de.uniks.stp25.controller.sub.HarborTradeSubComponent">
+
+    <ImageView fx:id="backgroundImageView" fitHeight="600.0" fitWidth="650.0"/>
+
+    <BorderPane>
+        <top>
+            <HBox fx:id="topHBox" alignment="CENTER" prefHeight="150.0" spacing="15.0">
+                <BorderPane.margin>
+                    <Insets top="20.0"/>
+                </BorderPane.margin>
+            </HBox>
+        </top>
+
+        <center>
+            <VBox alignment="CENTER">
+                <BorderPane.margin>
+                    <Insets bottom="100.0"/>
+                </BorderPane.margin>
+                <Text fx:id="infoText" styleClass="trade-dialog-text" textAlignment="CENTER" wrappingWidth="200.0"
+                      text="Select resources..."/>
+            </VBox>
+        </center>
+
+        <bottom>
+            <HBox fx:id="bottomHBox" alignment="CENTER" prefHeight="150.0" spacing="15.0">
+                <BorderPane.margin>
+                    <Insets bottom="20.0"/>
+                </BorderPane.margin>
+            </HBox>
+        </bottom>
+    </BorderPane>
+
+    <ImageView fx:id="backArrowImageView" fitHeight="40.0" fitWidth="40.0"
+               onMouseClicked="#onCancelClick" pickOnBounds="true" preserveRatio="true"
+               StackPane.alignment="TOP_LEFT">
+        <StackPane.margin>
+            <Insets left="130.0" top="15.0"/>
+        </StackPane.margin>
+        <Image url="@../../images/zurueckPfeil_100.png"/>
+    </ImageView>
+
+</fx:root>

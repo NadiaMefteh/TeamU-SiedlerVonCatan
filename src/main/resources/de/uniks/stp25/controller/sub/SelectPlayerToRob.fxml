@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+
+<fx:root type="javafx.scene.layout.StackPane"
+         xmlns:fx="http://javafx.com/fxml/1"
+         fx:controller="de.uniks.stp25.controller.sub.SelectPlayerToRobController"
+         prefHeight="563.0" prefWidth="711.0"
+         stylesheets="@../../styles/GlobalStyles.css">
+
+    <ImageView fitHeight="563.0" fitWidth="711.0" pickOnBounds="true" preserveRatio="true">
+        <Image url="@../../images/InGame/Hintergruende/schriftrolle_handel.png"/>
+    </ImageView>
+
+    <VBox alignment="CENTER" maxWidth="450.0" spacing="15.0">
+        <padding>
+            <Insets top="100.0" right="20.0" bottom="80.0" left="20.0"/>
+        </padding>
+
+        <Text styleClass="cinzel-title" text="ROB"/>
+
+        <Text style="-fx-font-size: 20px; -fx-text-align: center;"
+              text="Choose a Player You Want to Rob"
+              wrappingWidth="200.0"/>
+
+        <ListView fx:id="playerListView" maxHeight="150.0" maxWidth="250.0"
+                  style="-fx-background-color: transparent; -fx-border-color: transparent;"/>
+
+        <Button onAction="#onCancel" styleClass="button" text="Cancel"/>
+    </VBox>
+
+</fx:root>

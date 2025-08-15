@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<fx:root fillHeight="false" minHeight="46.0" minWidth="246.0" prefHeight="46.0" spacing="10.0" style="-fx-background-color: transparent;" stylesheets="@../../styles/GlobalStyles.css" type="HBox" xmlns="http://javafx.com/javafx/21.0.7" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.uniks.stp25.controller.sub.SingleUserKickableController">
+   <children>
+      <VBox prefHeight="200.0" prefWidth="100.0" HBox.hgrow="ALWAYS">
+         <children>
+            <Label fx:id="usernameLabel" maxWidth="-Infinity" minWidth="-Infinity" prefHeight="45.0" prefWidth="239.0" style="-fx-border-width: 2; -fx-border-color: #4b3b2a; -fx-border-radius: 10; -fx-background-color: white; -fx-background-radius: 10;" text="USER">
+               <font>
+                  <Font size="14.0" />
+               </font>
+               <padding>
+                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+               </padding>
+               <graphic>
+                  <StackPane fx:id="colorStack" prefHeight="30.0" prefWidth="30.0" style="-fx-background-radius: 15; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 3, 0, 1, 1);">
+                     <children>
+                        <ImageView fx:id="colorStatusImage" fitHeight="30.0" fitWidth="30.0" />
+                     </children>
+                  </StackPane>
+               </graphic>
+               <VBox.margin>
+                  <Insets bottom="5.0" top="5.0" />
+               </VBox.margin>
+            </Label>
+         </children>
+      </VBox>
+      <Button fx:id="kickPlayerButton" maxHeight="46.0" minHeight="46.0" minWidth="44.0" mnemonicParsing="false" onAction="#handleKickPlayerClicked" prefHeight="46.0" prefWidth="44.0" style="-fx-border-width: 2;">
+         <font>
+            <Font size="11.0" />
+         </font>
+         <graphic>
+            <ImageView fx:id="kickImageView" fitHeight="27.0" fitWidth="44.0" pickOnBounds="true" preserveRatio="true" />
+         </graphic>
+         <HBox.margin>
+            <Insets bottom="5.0" top="5.0" />
+         </HBox.margin>
+         <padding>
+            <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+         </padding>
+      </Button>
+      <ImageView fx:id="readyStatusImage" fitHeight="44.0" fitWidth="44.0" pickOnBounds="true" preserveRatio="true">
+         <HBox.margin>
+            <Insets bottom="2.0" top="2.0" />
+         </HBox.margin>
+      </ImageView>
+   </children>
+   <opaqueInsets>
+      <Insets />
+   </opaqueInsets>
+</fx:root>

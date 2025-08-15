@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.text.Font?>
+
+<fx:root alignment="CENTER_LEFT" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="54.0" prefWidth="360.0" spacing="10.0" type="HBox" xmlns="http://javafx.com/javafx/21.0.7" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.uniks.stp25.controller.sub.MemberSubComponent">
+   <children>
+
+      <!-- Spielername -->
+      <Label fx:id="memberLabel" maxWidth="2000.0" minWidth="267.0" prefHeight="45.0" prefWidth="302.0" style="-fx-border-width: 2; -fx-border-color: #4b3b2a; -fx-border-radius: 10; -fx-background-color: white; -fx-background-radius: 10;" stylesheets="@../../styles/GlobalStyles.css" text="PlayerXY">
+         <font>
+            <Font size="14.0" />
+         </font>
+         <HBox.margin>
+            <Insets bottom="5.0" top="5.0" />
+         </HBox.margin>
+         <padding>
+            <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+         </padding>
+         <graphic>
+            <StackPane fx:id="colorStack" prefHeight="30.0" prefWidth="30.0" style="-fx-background-radius: 15; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 3, 0, 1, 1);">
+               <children>
+                  <ImageView fx:id="colorImageView" fitHeight="30.0" fitWidth="30.0" />
+               </children>
+            </StackPane>
+         </graphic>
+      </Label>
+
+      <!-- Ready/Not Ready Icon -->
+      <ImageView fx:id="readyView" fitHeight="40.0" fitWidth="40.0" pickOnBounds="true" preserveRatio="true" />
+
+   </children>
+</fx:root>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+
+<fx:root alignment="CENTER" prefHeight="88.0" prefWidth="422.0" spacing="10.0" style="-fx-background-color: rgba(255, 255, 255, 0.5); -fx-background-radius: 20;" type="HBox" xmlns="http://javafx.com/javafx/21.0.7" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.uniks.stp25.controller.sub.MusicController">
+   <children>
+      <ImageView fx:id="previousView" fitHeight="63.0" fitWidth="63.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../images/previousSong.png" />
+         </image>
+         <HBox.margin>
+            <Insets />
+         </HBox.margin>
+      </ImageView>
+      <ImageView fx:id="stopView" fitHeight="63.0" fitWidth="63.0" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../../images/stopAndPlay.png" />
+      </image>
+      <HBox.margin>
+         <Insets />
+      </HBox.margin>
+      </ImageView>
+      <ImageView fx:id="nextView" fitHeight="63.0" fitWidth="63.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../images/nextSong.png" />
+         </image>
+         <HBox.margin>
+            <Insets />
+         </HBox.margin>
+      </ImageView>
+      <ImageView fx:id="volumeDownView" fitHeight="63.0" fitWidth="63.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../images/volumeDown.png" />
+         </image>
+         <HBox.margin>
+            <Insets left="20.0" />
+         </HBox.margin>
+      </ImageView>
+      <ImageView fx:id="volumeUpView" fitHeight="63.0" fitWidth="63.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../images/volumeUp.png" />
+         </image>
+         <HBox.margin>
+            <Insets />
+         </HBox.margin>
+      </ImageView>
+   </children>
+   <opaqueInsets>
+      <Insets top="10.0" />
+   </opaqueInsets>
+</fx:root>

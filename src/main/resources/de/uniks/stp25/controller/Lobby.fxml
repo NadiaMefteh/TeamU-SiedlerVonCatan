@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+
+<StackPane fx:id="rootStackPane" prefHeight="1451.0" prefWidth="2446.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.uniks.stp25.controller.LobbyController">
+   <HBox fx:id="componentHBox" alignment="CENTER" prefHeight="1547.0" prefWidth="2446.0" spacing="60.0" />
+   <HBox fx:id="topHBox" alignment="CENTER_RIGHT" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="88.0" prefWidth="515.0" spacing="5.0" StackPane.alignment="TOP_RIGHT">
+      <children>
+         <HBox fx:id="musicControllerBox" prefHeight="92.0" prefWidth="442.0" visible="false">
+            <opaqueInsets>
+               <Insets />
+            </opaqueInsets>
+            <HBox.margin>
+               <Insets />
+            </HBox.margin>
+         </HBox>
+         <HBox alignment="CENTER" prefHeight="88.0" prefWidth="88.0" style="-fx-background-color: rgba(255, 255, 255, 0.5); -fx-background-radius: 20;">
+            <children>
+               <ImageView fx:id="optionsView" fitHeight="88.0" fitWidth="88.0" onMouseClicked="#onOptionsClick" pickOnBounds="true" preserveRatio="true">
+                  <image>
+                     <Image url="@../images/options.png" />
+                  </image>
+                  <HBox.margin>
+                     <Insets />
+                  </HBox.margin>
+               </ImageView>
+            </children>
+            <HBox.margin>
+               <Insets right="10.0" />
+            </HBox.margin>
+         </HBox>
+      </children>
+   </HBox>
+   <HBox alignment="CENTER" maxHeight="80.0" maxWidth="80.0" minHeight="80.0" minWidth="80.0" prefHeight="80.0" prefWidth="80.0" StackPane.alignment="TOP_LEFT">
+      <children>
+         <ImageView fx:id="mapEditorIcon" fitHeight="80.0" fitWidth="80.0" onMouseClicked="#onMapEditorClick" pickOnBounds="true" preserveRatio="true">
+            <image>
+               <Image url="@../images/MapEditor/map_editor_icon.png" />
+            </image></ImageView>
+      </children>
+   </HBox>
+   <padding>
+      <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+   </padding>
+
+</StackPane>

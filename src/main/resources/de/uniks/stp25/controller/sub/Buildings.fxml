@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<fx:root fx:id="buildingsRoot" maxHeight="265.0" minHeight="265.0" prefHeight="265.0" prefWidth="174.0" type="StackPane" xmlns="http://javafx.com/javafx/21.0.7" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.uniks.stp25.controller.sub.BuildingsController">
+   <VBox alignment="CENTER" maxHeight="265.0" minHeight="265.0" prefHeight="265.0" spacing="15.0" style="-fx-background-color: rgba(197, 213, 224, 0.7); -fx-background-radius: 20; -fx-border-color: black; -fx-border-width: 2; -fx-border-radius: 20;">
+      <padding>
+         <Insets bottom="20.0" left="15.0" right="15.0" top="20.0" />
+      </padding>
+      <ImageView fx:id="cityImage" fitHeight="90.0" fitWidth="120.0" pickOnBounds="true" preserveRatio="true" onMouseEntered="#onHoverCity"
+                 onMouseExited="#onExitCity"  />
+      <ImageView fx:id="settlementImage" fitHeight="80.0" fitWidth="80.0" pickOnBounds="true" preserveRatio="true" onMouseEntered="#onHoverSettlement"
+                 onMouseExited="#onExitSettlement"/>
+      <ImageView fx:id="roadImage" fitHeight="20.0" fitWidth="140.0" pickOnBounds="true" preserveRatio="true" onMouseEntered="#onHoverRoad"
+                 onMouseExited="#onExitRoad">
+         <VBox.margin>
+            <Insets top="10.0" />
+         </VBox.margin>
+      </ImageView>
+   </VBox>
+</fx:root>

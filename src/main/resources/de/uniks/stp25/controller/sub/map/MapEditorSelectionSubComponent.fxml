@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+<fx:root maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="200.0" prefWidth="1050.0" style="-fx-background-color: fcd596;" stylesheets="@../../../styles/GlobalStyles.css" type="HBox" xmlns="http://javafx.com/javafx/21.0.7" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.uniks.stp25.controller.sub.map.MapEditorSelectionSubComponent">
+   <children>
+      <VBox HBox.hgrow="ALWAYS">
+         <children>
+            <HBox prefHeight="100.0" prefWidth="200.0" style="-fx-background-color: transparent;">
+               <children>
+                  <TextArea editable="false" styleClass="text-area-transparent" prefHeight="200.0" prefWidth="130.0"  text="Name:" wrapText="true">
+                     <font>
+                        <Font size="24.0" />
+                     </font>
+                  </TextArea>
+                  <TextArea fx:id="nameTextArea" styleClass="text-area-transparent" prefHeight="200.0" prefWidth="200.0" text="Loading..." wrapText="true" HBox.hgrow="ALWAYS">
+                     <font>
+                        <Font size="22.0" />
+                     </font>
+                  </TextArea>
+               </children>
+            </HBox>
+            <HBox prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <TextArea prefHeight="200.0" styleClass="text-area-transparent" prefWidth="200.0" text="Description:">
+                     <font>
+                        <Font size="24.0" />
+                     </font>
+                  </TextArea>
+                  <TextArea fx:id="descriptionTextArea" styleClass="text-area-transparent" prefHeight="200.0" prefWidth="200.0"  text="Loading..." wrapText="true" HBox.hgrow="ALWAYS">
+                     <font>
+                        <Font size="22.0" />
+                     </font>
+                  </TextArea>
+               </children>
+            </HBox>
+         </children>
+         <HBox.margin>
+            <Insets right="10.0" />
+         </HBox.margin></VBox>
+      <VBox alignment="CENTER" prefHeight="200.0" prefWidth="100.0" spacing="15.0">
+         <children>
+            <HBox fx:id="removeHBox" alignment="CENTER" prefHeight="45.0" prefWidth="100.0" style="-fx-background-color: #fcd596; -fx-background-radius: 8; -fx-border-color: #090505; -fx-border-radius: 8; -fx-border-width: 1.5;">
+               <children>
+                  <ImageView fitHeight="40.0" fitWidth="40.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../images/MapEditor/trashIcon.png" />
+                     </image>
+                  </ImageView>
+               </children>
+            </HBox>
+            <HBox fx:id="editHBox" alignment="CENTER" prefHeight="45.0" prefWidth="100.0" style="-fx-background-color: #fcd596; -fx-background-radius: 8; -fx-border-color: #090505; -fx-border-radius: 8; -fx-border-width: 1.5;">
+               <children>
+                  <ImageView fitHeight="40.0" fitWidth="40.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../images/map_editor_icon_orange.png" />
+                     </image>
+                  </ImageView>
+               </children>
+            </HBox>
+            <HBox fx:id="renameHBox" alignment="CENTER" prefHeight="45.0" prefWidth="100.0" style="-fx-background-color: #fcd596; -fx-background-radius: 8; -fx-border-color: #090505; -fx-border-radius: 8; -fx-border-width: 1.5;">
+               <children>
+                  <ImageView fitHeight="40.0" fitWidth="40.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../images/rename_icon_orange.png" />
+                     </image>
+                  </ImageView>
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </children>
+   <padding>
+      <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+   </padding>
+</fx:root>

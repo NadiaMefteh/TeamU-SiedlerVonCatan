@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<fx:root maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="519.0" prefWidth="321.0" style="-fx-background-color: rgba(255,255,255,0.6); -fx-background-radius: 40;" stylesheets="@../../styles/GlobalStyles.css" type="VBox" xmlns="http://javafx.com/javafx/21.0.7" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.uniks.stp25.controller.sub.GamesController">
+   <children>
+      <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="50.0" prefWidth="321.0" style="-fx-font-size: 50; -fx-font-weight: bold;" text="GAMES" textAlignment="CENTER">
+         <font>
+            <Font name="Trebuchet MS" size="50.0" />
+         </font>
+         <VBox.margin>
+            <Insets top="10.0" />
+         </VBox.margin>
+      </Label>
+      <HBox style="-fx-spacing: 0;">
+         <children>
+            <TextField fx:id="filterTextField" prefHeight="34.0" prefWidth="424.0" promptText="Filter Games...">
+               <HBox.margin>
+                  <Insets right="5.0" />
+               </HBox.margin>
+            </TextField>
+            <HBox style="-fx-background-color: #fcd596; -fx-background-radius: 5; -fx-border-color: black; -fx-border-radius: 5; -fx-border-width: 1;">
+               <children>
+                  <ImageView fx:id="sortModeImg" fitHeight="32.0" fitWidth="32.0" onMouseClicked="#switchSortMode" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../images/arrow_down.png" />
+                     </image>
+                  </ImageView>
+               </children>
+            </HBox>
+         </children>
+         <VBox.margin>
+            <Insets left="20.0" right="20.0" />
+         </VBox.margin>
+      </HBox>
+      <ListView fx:id="gamesListView" prefHeight="272.0" prefWidth="282.0" style="-fx-border-width: 4;" stylesheets="@../../styles/GlobalStyles.css">
+         <VBox.margin>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="5.0" />
+         </VBox.margin>
+      </ListView>
+      <Button fx:id="newGameButton" mnemonicParsing="false" onAction="#handleNewGameClicked" prefHeight="61.0" prefWidth="206.0" style="-fx-border-width: 3; -fx-font-size: 21;" text="NEW GAME">
+         <VBox.margin>
+            <Insets bottom="20.0" left="60.0" right="60.0" top="20.0" />
+         </VBox.margin>
+         <font>
+            <Font size="21.0" />
+         </font>
+      </Button>
+   </children>
+</fx:root>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<fx:root fx:id="customSpinnerRootHBox" alignment="CENTER" prefHeight="25.0" prefWidth="125.0" style="-fx-max-height: 40; -fx-background-color: #fcd596; -fx-border-color: #090505; -fx-border-radius: 8; -fx-border-width: 1.5; -fx-background-radius: 8;" styleClass="CustomSpinnerLR" type="HBox" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.uniks.stp25.controller.util.CustomSpinnerLRController">
+    <children>
+        <ImageView fx:id="leftImageView" fitHeight="15.0" fitWidth="15.0" pickOnBounds="true" preserveRatio="true">
+            <Image url="@../../images/plus.png" />
+        </ImageView>
+        <Label fx:id="label" alignment="CENTER" prefWidth="10000.0" text="0" HBox.hgrow="ALWAYS" />
+        <ImageView fx:id="rightImageView" fitHeight="15.0" fitWidth="15.0" pickOnBounds="true" preserveRatio="true">
+            <Image url="@../../images/minus.png" />
+        </ImageView>
+    </children>
+   <opaqueInsets>
+      <Insets />
+   </opaqueInsets>
+   <padding>
+      <Insets left="5.0" right="5.0" />
+   </padding>
+</fx:root>

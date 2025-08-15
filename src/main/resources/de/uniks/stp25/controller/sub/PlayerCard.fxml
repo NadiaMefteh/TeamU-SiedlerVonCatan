@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<fx:root fx:id="backgroundColor" minWidth="280.0" prefHeight="137.0" prefWidth="300.0" style="-fx-background-color: #6A8CAC; -fx-background-radius: 15; -fx-border-color: black; -fx-border-width: 2; -fx-border-radius: 12;" stylesheets="@../../styles/GlobalStyles.css" type="VBox" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.uniks.stp25.controller.sub.PlayerCardController">
+    <HBox alignment="CENTER_LEFT" spacing="15.0">
+        <padding>
+            <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+        </padding>
+        <StackPane fx:id="stackpaneColor" style="-fx-background-color: #F5F5DC; -fx-background-radius: 10; -fx-border-color: #B8860B; -fx-border-width: 2; -fx-border-radius: 8;">
+            <padding>
+                <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+            </padding>
+            <ImageView fx:id="playerImage" fitHeight="80.0" fitWidth="80.0" pickOnBounds="true" preserveRatio="true" />
+        </StackPane>
+        <VBox prefHeight="123.0" prefWidth="162.0" spacing="8.0" HBox.hgrow="ALWAYS">
+            <BorderPane maxHeight="40.0" maxWidth="170.0" minHeight="40.0" minWidth="170.0" prefHeight="40.0" prefWidth="170.0" style="-fx-background-color: #F5F5DC; -fx-background-radius: 10; -fx-border-color: #B8860B; -fx-border-width: 2; -fx-border-radius: 8;" VBox.vgrow="NEVER">
+                <clip>
+                    <Rectangle arcHeight="20" arcWidth="20" height="40.0" width="170.0" />
+                </clip>
+                <center>
+                    <Label fx:id="playerName" maxWidth="130.0" prefHeight="25.0" prefWidth="121.0" stylesheets="@../../styles/GlobalStyles.css" text="LangerNameTest" BorderPane.alignment="CENTER_LEFT">
+                        <BorderPane.margin>
+                            <Insets left="10.0" right="5.0" />
+                        </BorderPane.margin>
+                    </Label>
+                </center>
+                <right>
+                    <ImageView fx:id="longestRoadIcon" fitHeight="35.0" fitWidth="35.0" pickOnBounds="true" preserveRatio="true" onMouseEntered="#onLongestRouteHover" onMouseExited="#onLongestRouteExit" >
+                        <BorderPane.margin>
+                            <Insets right="5.0" />
+                        </BorderPane.margin>
+                        <Image url="@../../images/InGame/Sonstiges/longest_trade_route.png" />
+                    </ImageView>
+                </right>
+            </BorderPane>
+            <BorderPane>
+                <left>
+                    <StackPane alignment="TOP_LEFT" BorderPane.alignment="CENTER_LEFT">
+                        <ImageView fx:id="resourceList" fitHeight="75.0" fitWidth="55.0" pickOnBounds="true" preserveRatio="true" />
+                        <Label fx:id="resourceCount" alignment="CENTER" prefHeight="26" prefWidth="35.0" style="-fx-background-color: white; -fx-background-radius: 50; -fx-border-color: #8B4513; -fx-border-radius: 50; -fx-border-width: 2;" text="X" textAlignment="CENTER">
+                            <font>
+                                <Font name="Arial Bold" size="16.0" />
+                            </font>
+                            <StackPane.margin>
+                                <Insets left="-8.0" top="-8.0" />
+                            </StackPane.margin>
+                        </Label>
+                    </StackPane>
+                </left>
+
+                <right>
+                    <HBox alignment="CENTER_RIGHT" spacing="5.0" BorderPane.alignment="CENTER_RIGHT">
+                        <ImageView fx:id="largestArmyIcon" fitHeight="55.0" fitWidth="55.0" pickOnBounds="true" preserveRatio="true" />
+                        <StackPane maxWidth="60.0" minWidth="60.0" prefWidth="60.0">
+                            <ImageView fitHeight="60.0" fitWidth="60.0" pickOnBounds="true" preserveRatio="true">
+                                <Image url="@../../images/InGame/Sonstiges/victory_points.png" />
+                            </ImageView>
+                            <Label fx:id="victoryPointsLabel" stylesheets="@../../styles/GlobalStyles.css" text="0" textFill="BLACK" StackPane.alignment="CENTER">
+                                <font>
+                                    <Font name="Arial Bold" size="24.0" />
+                                </font>
+                            </Label>
+                        </StackPane>
+                    </HBox>
+                </right>
+            </BorderPane>
+        </VBox>
+    </HBox>
+</fx:root>

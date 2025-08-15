@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+
+<fx:root fx:id="rootStackPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="700.0" prefWidth="1300.0" stylesheets="@../../styles/GlobalStyles.css" type="StackPane" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.uniks.stp25.controller.sub.DevCardSelectionSubComponent">
+   <children>
+      <HBox alignment="CENTER">
+         <StackPane.margin>
+            <Insets bottom="50.0" left="155.0" right="190.0" top="50.0" />
+         </StackPane.margin>
+         <children>
+            <VBox alignment="CENTER" HBox.hgrow="ALWAYS">
+               <children>
+                  <HBox alignment="CENTER">
+                     <children>
+                        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="DEVELOPMENT CARDS">
+                           <HBox.margin>
+                              <Insets left="20.0" />
+                           </HBox.margin></Text>
+                        <Region prefHeight="200.0" prefWidth="200.0" HBox.hgrow="ALWAYS" />
+                        <Button fx:id="cancelButton" mnemonicParsing="false" onAction="#onCancelClicked" text="X" />
+                     </children>
+                     <padding>
+                        <Insets left="380.0" right="5.0" />
+                     </padding>
+                  </HBox>
+                  <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" VBox.vgrow="ALWAYS">
+                     <children>
+                        <StackPane alignment="TOP_RIGHT" prefHeight="150.0" prefWidth="200.0">
+                           <children>
+                              <ImageView fx:id="knightCardImage" fitHeight="400.0" fitWidth="200.0" onMouseClicked="#handlePlayKnightCard" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../../images/InGame/DevKarten/knightCardFinal.png" />
+                                 </image>
+                              </ImageView>
+                              <Label fx:id="knightCardCountLabel" alignment="CENTER" contentDisplay="CENTER" prefWidth="40.0" style="-fx-background-color: white; -fx-background-radius: 50; -fx-border-color: #8B4513; -fx-border-radius: 50; -fx-border-width: 2;" text="X" textAlignment="CENTER" />
+                           </children>
+                           <padding>
+                              <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                           </padding>
+                        </StackPane>
+                        <StackPane alignment="TOP_RIGHT" prefHeight="150.0" prefWidth="200.0">
+                           <children>
+                              <ImageView fx:id="monopolyCardImage" fitHeight="400.0" fitWidth="200.0" onMouseClicked="#handlePlayMonopolyCard" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../../images/InGame/DevKarten/MonopolyCardFinal.png" />
+                                 </image>
+                              </ImageView>
+                              <Label fx:id="monopolyCardCountLabel" alignment="CENTER" contentDisplay="CENTER" prefWidth="40.0" style="-fx-background-color: white; -fx-background-radius: 50; -fx-border-color: #8B4513; -fx-border-radius: 50; -fx-border-width: 2;" text="X" textAlignment="CENTER" />
+                           </children>
+                           <padding>
+                              <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                           </padding>
+                        </StackPane>
+                        <StackPane alignment="TOP_RIGHT" prefHeight="150.0" prefWidth="200.0">
+                           <children>
+                              <ImageView fx:id="yearOfPlentyCardImage" fitHeight="400.0" fitWidth="200.0" onMouseClicked="#handlePlayYearOfPlentyCard" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../../images/InGame/DevKarten/yearOfPlentyCardFinal.png" />
+                                 </image>
+                              </ImageView>
+                              <Label fx:id="yearOfPlentyCardCountLabel" alignment="CENTER" contentDisplay="CENTER" prefWidth="40.0" style="-fx-background-color: white; -fx-background-radius: 50; -fx-border-color: #8B4513; -fx-border-radius: 50; -fx-border-width: 2;" text="X" textAlignment="CENTER" />
+                           </children>
+                           <padding>
+                              <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                           </padding>
+                        </StackPane>
+                        <StackPane alignment="TOP_RIGHT" prefHeight="150.0" prefWidth="200.0">
+                           <children>
+                              <ImageView fx:id="roadBuildingCardImage" fitHeight="400.0" fitWidth="200.0" onMouseClicked="#handlePlayBuildRoadCard" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../../images/InGame/DevKarten/roadBuildingDevCardFinal.png" />
+                                 </image>
+                              </ImageView>
+                              <Label fx:id="roadBuildingCardCountLabel" alignment="CENTER" contentDisplay="CENTER" prefWidth="40.0" style="-fx-background-color: white; -fx-background-radius: 50; -fx-border-color: #8B4513; -fx-border-radius: 50; -fx-border-width: 2;" text="X" textAlignment="CENTER" />
+                           </children>
+                           <padding>
+                              <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                           </padding>
+                        </StackPane>
+                        <StackPane alignment="TOP_RIGHT" prefHeight="150.0" prefWidth="200.0">
+                           <children>
+                              <ImageView fx:id="winningPointCardImage" fitHeight="400.0" fitWidth="200.0" onMouseClicked="#handlePlayVictoryPointCard" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../../images/InGame/DevKarten/victoryPointFinal.png" />
+                                 </image>
+                              </ImageView>
+                              <Label fx:id="winningPointCardCountLabel" alignment="CENTER" contentDisplay="CENTER" prefWidth="40.0" style="-fx-background-color: white; -fx-background-radius: 50; -fx-border-color: #8B4513; -fx-border-radius: 50; -fx-border-width: 2;" text="X" textAlignment="CENTER" />
+                           </children>
+                           <padding>
+                              <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                           </padding>
+                        </StackPane>
+                     </children>
+                     <VBox.margin>
+                        <Insets />
+                     </VBox.margin>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+   </children>
+</fx:root>

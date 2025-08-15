@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<fx:root fx:id="rootPane" prefHeight="166.0" prefWidth="90.0" stylesheets="@../../styles/GlobalStyles.css" type="AnchorPane" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.uniks.stp25.controller.sub.DevelopmentCardSubComponent">
+    <ImageView fx:id="devImage" fitHeight="92.0" fitWidth="64.0" layoutX="16.0" layoutY="37.0" pickOnBounds="true" preserveRatio="true">
+    </ImageView>
+   <Label fx:id="knightCounter" alignment="CENTER" layoutX="53.0" layoutY="38.0" mouseTransparent="true" prefHeight="26" prefWidth="25.0" style="-fx-background-color: white; -fx-background-radius: 50; -fx-border-color: #8B4513; -fx-border-radius: 50; -fx-border-width: 2;" text="X" textAlignment="CENTER" visible="false">
+      <font>
+         <Font name="Arial Bold" size="16.0" />
+      </font>
+   </Label>
+</fx:root>
